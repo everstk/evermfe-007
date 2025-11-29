@@ -1,0 +1,36 @@
+# ===========================================================
+#                       ️WARNING
+# ===========================================================
+# THIS FILE SHOULD NOT BE EDITED MANUALLY.
+# To modify the version or settings of a plugin, use:
+#   stk update plugin
+# To remove a plugin, use:
+#   stk remove plugin
+# To add a new feature to the project, use:
+#   stk apply plugin
+# ===========================================================
+
+schema-version: v2
+kind: manifest
+metadata:
+  name: evermfe-007
+  description: "Describe your app explaining its purpose."
+  stack: ''
+spec:
+  type: app
+  plugins:
+    - name: adp-labs/baseline-mfe@0.0.1
+      alias: baseline-mfe-01kb6v8j2dmcpzyh2njcjdz8sf
+      plugin-version-id: 01KB3CMG3PN7RDJPM5FWRJ4H71
+      type: app
+      inputs:
+        name: evermfe-007
+      inputs-envs: {}
+      connections:
+        generates: []
+        requires: []
+      links:
+        generates: []
+  global-inputs: {}
+  global-computed-inputs: {}
+  repository: https://github.com/everstk/evermfe-007.git
